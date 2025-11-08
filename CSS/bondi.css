@@ -1,0 +1,211 @@
+:root{
+    --dark: #19283f;
+    --green: #33d1cc;
+    --red: #ff3150;
+    --yellow: #ffc400;
+    --blue: #eff7fa;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+.main-title::after{
+    content: "";
+    width: 120px;
+    height: 2px;
+    background-color: var(--green);
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Start Navbar */
+.navbar{
+    background-color: var(--dark);
+    .navbar-toggler{
+        color: white;
+        font-size: 25px;
+        border-color: white;
+        &:focus{
+            box-shadow: none;
+        }
+    }
+    .navbar-nav{
+        .nav-link{
+            color: white;
+            &.active,
+            &:hover,
+            &:focus{
+                color: var(--green);
+            }
+        }
+    }
+    .search{
+        border-left: 1px solid var(--green);
+        i{
+            color: var(--green);
+        }
+    }
+}
+/* End Navbar */
+
+/* Start Landing */
+.landing{
+    background-color: var(--dark);
+    min-height: calc(100vh - 72px);
+}
+/* End Landing */
+
+/* Start Features */
+.features{
+    .icon-holder{
+        height: 200px;
+        i{
+            left: 50%;
+            transform: translateX(-50%);
+            &.number{
+                font-size: 12rem;
+                color: var(--blue);
+            }
+            &.icon{
+                color: var(--green);
+            }
+        }
+    }
+    h4{
+        color: var(--yellow);
+    }
+}
+/* End Features */
+
+/* Start Our Work */
+.our-work{
+    background-color: var(--blue);
+    ul{
+        li{
+            padding: .5rem 1rem;
+            cursor: pointer;
+            &.active{
+                background-color: var(--red);
+                color: var(--yellow);
+            }
+            &:not(.active):hover{
+                color: var(--red);
+            }
+        }
+    }
+    .box{
+        padding: 5px;
+        overflow: hidden;
+        &::before{
+            content: attr(data-work);
+            position: absolute;
+            background-color: rgba(51, 209, 204, .76);
+            width: calc(100% - 10px);
+            height: calc(100% - 10px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: white;
+            transition: .3s;
+            font-size: 1.5rem;
+            transform: translateX(calc(-100% - 5px));
+        }
+        &:hover{
+            &::before{
+                transform: translateX(0);
+            }
+        }
+    }
+    .btn{
+        width: 220px;
+    }
+}
+/* End Our Work */
+
+/* Start Stuff */
+.our-stuff{
+    .description{
+        max-width: 500px;
+    }
+}
+/* End Stuff */
+
+/* Start Team */
+.our-team{
+    background-color: var(--blue);
+    h2{
+        color: var(--yellow);
+    }
+    h4{
+        background-color: var(--green);
+    }
+}
+/* End Team */
+
+/* Start Project */
+.project{
+    background-color: var(--dark);
+}
+/* End Project */
+
+/* Start Subscribe */
+.subscribe{
+    background-color: var(--yellow);
+    input[type="email"]{
+        border: none;
+        border-bottom: 1px solid white;
+        &:focus{
+            outline: none;
+        }
+        &::placeholder{
+            color: white;
+        }
+    }
+    input[type="submit"]{
+        background-color: var(--dark);
+        color: var(--yellow);
+    }
+}
+/* End Subscribe */
+
+/* Start Footer */
+footer{
+    background-color: var(--dark);
+    .copyright{
+        > span{
+            color: var(--green);
+        }
+        div{
+            span{
+                color: var(--yellow);
+            }
+        }
+    }
+    .contact{
+        ul{
+            li{
+                i{
+                    width: 20px;
+                    height: 20px;
+                    &.facebook{
+                        background-color: #1877f2;
+                    }
+                    &.twitter{
+                        background-color: #1da1f2;
+                    }
+                    &.linkedin{
+                        background-color: #0a66c2;
+                    }
+                    &.youtube{
+                        background-color: #ff0000;
+                    }
+                }
+            }
+        }
+    }
+}
+/* End Footer */
